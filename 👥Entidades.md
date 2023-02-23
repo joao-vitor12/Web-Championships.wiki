@@ -4,7 +4,7 @@ Realiza a inscrição do time no campeonato
 
  Informa seus dados
 
-💰 Paga uma taxa para participar
+ Paga uma taxa para participar
 ***
 **👨‍💼Organizador**
 ***
@@ -12,7 +12,7 @@ Selecionar a quadra que deseja organizar o campeonato
 
 Escolhe o formato e as regras da competição
 ***
-** 🏟️ Locatário**
+**🏟️ Locatário**
 ***
 Disponibiliza a locação do espaço
 
