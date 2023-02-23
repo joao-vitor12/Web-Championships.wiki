@@ -2,20 +2,20 @@
 ***
 Realiza a inscrição do time no campeonato
 
- Informa seus dados
+ - Informa seus dados;
 
- Paga uma taxa para participar
+ - Paga uma taxa para participar;
 ***
 **👨‍💼Organizador**
 ***
-Selecionar a quadra que deseja organizar o campeonato
+Selecionar a quadra que deseja organizar o campeonato;
 
-Escolhe o formato e as regras da competição
+Escolhe o formato e as regras da competição;
 ***
 **🏟️ Locatário**
 ***
-Disponibiliza a locação do espaço
+Disponibiliza a locação do espaço;
 
-Informa as informações de disponibilidade
+Informa as informações de disponibilidade;
 
-Informa as características da quadra 
+Informa as características da quadra; 
