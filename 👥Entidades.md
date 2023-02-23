@@ -1,7 +1,7 @@
 ***
 **🏃Cliente**
 ***
-Realiza a inscrição do time no campeonato
+Realiza a inscrição do time no campeonato:
 
  - Informa seus dados;
 
@@ -15,8 +15,8 @@ Escolhe o formato e as regras da competição;
 ***
 **🏟️ Locatário**
 ***
-Disponibiliza a locação do espaço
+Disponibiliza a locação do espaço:
 
-- Informa as informações de disponibilidade;
+- Esclarece as informações de disponibilidade;
 
 - Informa as características da quadra; 
