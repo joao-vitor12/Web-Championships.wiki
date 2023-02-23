@@ -15,8 +15,8 @@ Escolhe o formato e as regras da competição;
 ***
 **🏟️ Locatário**
 ***
-Disponibiliza a locação do espaço;
+Disponibiliza a locação do espaço
 
-Informa as informações de disponibilidade;
+- Informa as informações de disponibilidade;
 
-Informa as características da quadra; 
+- Informa as características da quadra; 
