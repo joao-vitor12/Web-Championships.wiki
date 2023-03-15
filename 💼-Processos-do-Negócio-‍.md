@@ -5,7 +5,7 @@
 Feito por Alessandro
 
 ***
-![image](https://user-images.githubusercontent.com/126192314/225461366-93b4a8bf-9459-4d13-830a-cf89323c427c.png)
+![image](https://user-images.githubusercontent.com/126192314/225461913-1ffddde3-f122-4bd4-b0e7-625a1e25993c.png)
 
 Feito por João
 
