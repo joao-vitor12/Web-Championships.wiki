@@ -5,11 +5,11 @@
 Feito por Alessandro
 
 ***
-![image](https://user-images.githubusercontent.com/126192314/225461913-1ffddde3-f122-4bd4-b0e7-625a1e25993c.png)
+![image](https://user-images.githubusercontent.com/126192314/225466828-fd785f15-1ffc-479e-b607-53f27bfb1fa8.png)
 
 Feito por João
 
 ***
 
 
-Feito por Daniel Alves Cunha
+Feito por Daniel Alves
