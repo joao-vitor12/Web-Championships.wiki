@@ -12,4 +12,4 @@ Feito por João
 ***
 ![image](https://user-images.githubusercontent.com/86078001/225467014-fd2b3158-5abd-4d62-a861-4ecba760da3f.png)
 
-Feito por Daniel Alves
+Feito por Daniel Alves Cunha
