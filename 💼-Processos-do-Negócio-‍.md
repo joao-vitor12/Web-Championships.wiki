@@ -10,6 +10,6 @@ Feito por Alessandro
 Feito por João
 
 ***
-![image](https://user-images.githubusercontent.com/126192314/225423975-f700907b-1f2d-45ea-92ac-e315abaf7f6e.png)
+
 
 Feito por Daniel Alves
