@@ -13,12 +13,18 @@ Feito por Alessandro
 
 ***
 ### Participar - Campeonato
-Feito por João
+Feito por João Vitor
 
 ![image](https://user-images.githubusercontent.com/126192314/228931262-198bd4f3-8fc1-4f50-a727-73909b1ef8d5.png)
 
 ![image](https://user-images.githubusercontent.com/126192314/228931414-766065f5-e9b7-4c6c-adba-3aabccf2a92b.png)
 
 ![image](https://user-images.githubusercontent.com/126192314/228933293-b0df7ece-0eb6-4103-bffe-8372543f85f9.png)
+
+***
+### Alugar - Campeonato
+Feito por Daniel Alves
+
+![image](https://user-images.githubusercontent.com/126192314/228981975-983b7121-c714-4bfe-8f6d-d01db413a4ce.png)
 
 ***
