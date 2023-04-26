@@ -12,5 +12,29 @@
 |   | Processo 1 |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
-| Caso de Uso:  | Locação |
-| Descrição: | O usuário realiza o registro da quadra em relação a disponibilidade de horários |
+| Caso de Uso:  | Locação da quadra |
+| Descrição: | O usuário realiza o registro da quadra em relação a disponibilidade de horários. |
+
+|   | Processo 2 |
+| ------------- | ------------- |
+| Ator:  | Organizador  |
+| Caso de Uso:  | Criação do campeonato |
+| Descrição: | O organizador registra o formato do campeonato desejado e aluga o local desejado. |
+
+|   | Processo 3 |
+| ------------- | ------------- |
+| Ator:  | Organizador  |
+| Caso de Uso:  | Pagamento do aluguel |
+| Descrição: | O organizador realiza o pagamento do local escolhido para o evento. |
+
+|   | Processo 4 |
+| ------------- | ------------- |
+| Ator:  | Participante  |
+| Caso de Uso:  | Participação no campeonato |
+| Descrição: | O participante realiza a inscrição no campeonato desejado. |
+
+|   | Processo 5 |
+| ------------- | ------------- |
+| Ator:  | Participante  |
+| Caso de Uso:  | Pagamento da taxa |
+| Descrição: | O usuário realiza o pagamento da taxa de inscrição do campeonato. |
