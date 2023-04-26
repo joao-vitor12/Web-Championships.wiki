@@ -11,6 +11,6 @@
 
 |   | Processo 1 |
 | ------------- | ------------- |
-| Ator:  | Content Cell  |
-| Caso de Uso:  | Content Cell  |
-| Descrição: | Content Cell  |
+| Ator:  | Locatário  |
+| Caso de Uso:  | Locação |
+| Descrição: | O usuário realiza o registro da quadra em relação a disponibilidade de horários |
