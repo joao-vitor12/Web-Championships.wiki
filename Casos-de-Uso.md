@@ -3,8 +3,10 @@
 
 # Dicionário de Dados:
 
-| First Header  Second Header |
+| Atores do Sistema |
 | -------------------------- |
-| Content Cell   Content Cell  |
-| Content Cell   Content Cell  |
+| 1. Locatário: Usuário que usará o sistema para disponibilizar possíveis horários da sua quadra  |
+| 2. Organizador: Usuário que usará o sistema para criar e organizar campeonato(s)  |
+| 3. Participante: Usuário que usará o sistema para participar de campeonato(s)  |
+
 
