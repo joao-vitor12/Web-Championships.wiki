@@ -42,5 +42,5 @@
 |   | Processo 6 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
-| Caso de Uso:  | Histórico de participação |
+| Caso de Uso:  | Histórico de campeonatos participados |
 | Descrição: | O participante possuí um histórico, contendo informações de campeonatos participados. |
