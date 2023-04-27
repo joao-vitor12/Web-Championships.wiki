@@ -36,7 +36,7 @@
 |   | Processo 5 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
-| Caso de Uso:  | Inscrição no campeonato |
+| Caso de Uso:  | Realiza a inscrição no campeonato |
 | Descrição: | O participante realiza a inscrição no campeonato que deseja participar. |
 
 |   | Processo 6 |
