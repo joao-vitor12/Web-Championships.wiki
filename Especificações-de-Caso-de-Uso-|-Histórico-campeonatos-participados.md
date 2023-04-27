@@ -1,4 +1,4 @@
-|   | Inscrição no Campeonato |
+1. |   | Inscrição no Campeonato |
 | ------------- | ------------- |
 | Ator:  | Participante  |
 | Caso de Uso:  | Histórico de participação |
@@ -9,5 +9,5 @@
 ## Fluxo Principal
 | Participante | Sistema |
 | ------------- | ------------- |
-| 1 - Requisita ver o histórico de campeonatos participados.  | 2 - Mostra os campeonatos participados em ordem cronológica. |
+| 1 - O participante requisita ver o histórico de campeonatos participados.  | 2 - O sistema mostra os campeonatos participados. |
 
