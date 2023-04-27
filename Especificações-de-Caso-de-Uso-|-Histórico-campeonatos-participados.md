@@ -1,4 +1,4 @@
-1. |   | Inscrição no Campeonato |
+|   | Inscrição no Campeonato |
 | ------------- | ------------- |
 | Ator:  | Participante  |
 | Caso de Uso:  | Histórico de participação |
