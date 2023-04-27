@@ -17,7 +17,7 @@
 ## Fluxo Alternativo - Localização e/ou Modalidade
 | Participante | Sistema |
 | ------------- | ------------- |
-|     | 4 - O sistema analisa os dados solicitados e informa que não há campeonatos disponíveis devido a localização e/ou modalidade.  |
+|     | 4 - O sistema analisa os dados solicitados e informa que não há campeonatos disponíveis para a localização e/ou modalidade.  |
 | 5 - O participante retorna para a etapa 1.  |      |
 ***
 ## Fluxo Alternativo - Pagamento
