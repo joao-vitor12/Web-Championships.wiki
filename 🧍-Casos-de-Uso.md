@@ -1,5 +1,5 @@
 ## Diagrama de Casos de Uso:
-![image](https://user-images.githubusercontent.com/126192314/234722257-467804f2-2d41-4a4e-b194-36e5cdba586b.png)
+![image](https://user-images.githubusercontent.com/126192314/234956751-b819052f-eeda-43ac-86ba-db70695ff1af.png)
 
 ##  Dicionário de Dados:
 
@@ -17,24 +17,30 @@
 
 |   | Processo 2 |
 | ------------- | ------------- |
-| Ator:  | Organizador  |
-| Caso de Uso:  | Criação do campeonato |
-| Descrição: | O organizador registra o formato do campeonato desejado e aluga o local desejado. |
+| Ator:  | Locatário  |
+| Caso de Uso:  | Acesso aos horários agendados |
+| Descrição: | O usuário é capaz de acessar os horários que houve agendamento em sua quadra. |
 
 |   | Processo 3 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
-| Caso de Uso:  | Pagamento do aluguel |
-| Descrição: | O organizador realiza o pagamento do local escolhido para o evento. |
+| Caso de Uso:  | Organiza o campeonato |
+| Descrição: | O organizador registra o formato do campeonato desejado e aluga o local desejado. |
 
 |   | Processo 4 |
 | ------------- | ------------- |
-| Ator:  | Participante  |
-| Caso de Uso:  | Participação no campeonato |
-| Descrição: | O participante realiza a inscrição no campeonato desejado. |
+| Ator:  | Organizador  |
+| Caso de Uso:  | Histórico de organização |
+| Descrição: | O organizador possuí acesso ao histórico de campeonatos criados. |
 
 |   | Processo 5 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
-| Caso de Uso:  | Pagamento da taxa |
-| Descrição: | O usuário realiza o pagamento da taxa de inscrição do campeonato. |
+| Caso de Uso:  | Inscrição no campeonato |
+| Descrição: | O participante realiza a inscrição no campeonato que deseja participar. |
+
+|   | Processo 6 |
+| ------------- | ------------- |
+| Ator:  | Participante  |
+| Caso de Uso:  | Histórico de participação |
+| Descrição: | O participante possuí um histórico, contendo informações de campeonatos participados. |
