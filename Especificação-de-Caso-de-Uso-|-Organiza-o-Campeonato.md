@@ -27,10 +27,7 @@
 # Fluxo Alternativo(O cliente não realiza o pagamento)
 |  Ações do Cliente | Ações do Sistema |
 | ------------- | ------------- |
-| 1- O cliente requisita organizar um campeonato  | 2-O sistema requeri o formato do campeonato e a região de preferencia do cliente  |
-| 3- O cliente solicita a região de presencia para seu campeonato e diz como será o formato dele   | 4-O sistema mostra aos clientes os locais e os horários disponíveis  que mais se adequam a sua requisição  |
-| 5- O cliente seleciona o local desejado  | 6-O sistema requisita o pagamento do cliente |
-| 7- O cliente NÃO realiza  o pagamento| 8-O sistema NÃO registra o campeonato do cliente |
+| 7- O cliente NÃO seleciona a forma de pagamento| 8-O sistema NÃO registra o campeonato do cliente |
 |                                       | 9-O sistema requeri outra solicitação de organizar um campeonato|
 
 
