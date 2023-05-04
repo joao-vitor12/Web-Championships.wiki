@@ -10,4 +10,4 @@
 | Participante | Sistema |
 | ------------- | ------------- |
 | 1 - O participante requisita ver o histórico de campeonatos participados.  | 2 - O sistema mostra os campeonatos participados. |
-
+Feito por João Vitor Simões Mendes
