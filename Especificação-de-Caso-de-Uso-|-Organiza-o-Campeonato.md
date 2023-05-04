@@ -27,8 +27,8 @@
 # Fluxo Alternativo(O cliente não realiza o pagamento)
 |  Ações do Cliente | Ações do Sistema |
 | ------------- | ------------- |
-| 7- O cliente NÃO seleciona a forma de pagamento| 8-O sistema NÃO registra o campeonato do cliente |
-|                                       | 9-O sistema requeri outra solicitação de organizar um campeonato|
+|                              | 8-O sistema informa que não foi efetuado o pagamento e não registra o campeonato|
+| 9-O cleinte volta para a etapa 7                                   |                                         |
 
 
 
