@@ -12,3 +12,6 @@
 |  Ações do Cliente | Ações do Sistema |
 | ------------- | ------------- |
 | 1- O cliente requisita o seu histórico de campeonatos desejados| 2-O sistema mostra para o cliente a relação de todos seus campeonatos organizados  |
+
+
+made by Alessandro Simões Medrano
