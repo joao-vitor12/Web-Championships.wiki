@@ -24,4 +24,4 @@
 | Participante | Sistema |
 | ------------- | ------------- |
 |     | 8 - O sistema informa que não ocorreu o pagamento e não conclui a inscrição do usuário. |
-| 9 - O participante retorna para a etapa 1.  |      |
+| 9 - O participante retorna para a etapa 7.  |      |
