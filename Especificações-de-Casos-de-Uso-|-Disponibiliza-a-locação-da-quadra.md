@@ -11,7 +11,7 @@
 | ------------- | ------------- |
 | 1 - Informa o localização.  | 2 - Faz a verificação das informações. |
 | 3 - Começa a fazer o anúncio sobre a quadra.  | 4 - O sistema oferece opções de detalhar mais sobre a quadra. |
-| 5 - Envia os dados.  | 6 - O sistema realiza o agendamento e faz anúncio da quadra. |
+| 5 - Envia os dados.  | 6 - O sistema realiza o faz anúncio da quadra. |
 
 ## Fluxo Alternativo
 | Locatário | Sistema |
