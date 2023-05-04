@@ -10,7 +10,7 @@
 | Participante | Sistema |
 | ------------- | ------------- |
 | 1 - O participante requisita participar em um campeonato.  | 2 - O sistema requeri dados do campeonato quanto ao desejo do usuário. |
-| 3 - O participante preenche as informações de endereço e modalidade desejada para o campeonato.  | 4 - O sistema analisa os dados solicitados e mostra campeonatos desejados. |
+| 3 - O participante preenche as informações de endereço e modalidade desejada para o campeonato.  | 4 - O sistema analisa os dados e mostra campeonatos disponíveis. |
 | 5 - O participante seleciona um campeonato.  | 6 - O sistema solicita o preenchimento de dados da equipe. |
 | 7 - O participante realiza o preenchimento.  | 8 - O sistema solicita o pagamento da taxa de inscrição do campeonato. |
 | 9 - O participante seleciona o modo de pagamento.  | 10 - O sistema realiza o pagamento e conclui a inscrição do cliente no campeonato. |
