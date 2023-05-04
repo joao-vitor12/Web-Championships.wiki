@@ -17,8 +17,3 @@
 | Locatário | Sistema |
 | ------------- | ------------- |
 | 1 - Pode acontecer de que o usuário queria pode mudar a data ou a hora.  | 2 - A data a hora pode não entrar nos dias uteis do negócio, o sistema pede para editar a data ou a hora. |
-
-## Fluxo Exceção
-| Locatário | Sistema |
-| ------------- | ------------- |
-| 1 - Pode haver alguma informação pendente. | 2 - O sistema retorna e pede para completar a informação. |
