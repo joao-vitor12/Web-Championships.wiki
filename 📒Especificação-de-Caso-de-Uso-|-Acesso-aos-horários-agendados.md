@@ -16,4 +16,4 @@
 ## Fluxo Alternativo
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - Pode acontecer de que o usuário queria pode mudar a data ou a hora.  | 2 - A data a hora pode não entrar nos dias uteis do negócio, o sistema pede para editar a data ou a hora. |
+| 1 - A quadra já pode estar ocupada.  | 2 - A data a hora pode não entrar nos dias uteis do negócio, o sistema pede para editar a data ou a hora. |
