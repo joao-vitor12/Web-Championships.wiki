@@ -18,7 +18,7 @@
 | Participante | Sistema |
 | ------------- | ------------- |
 |     | 4 - O sistema analisa os dados solicitados e informa que não há campeonatos disponíveis para a localização e/ou modalidade.  |
-| 5 - O participante retorna para a etapa 1.  |      |
+| 5 - O participante retorna para a etapa 3.  |      |
 ***
 ## Fluxo Alternativo - Pagamento
 | Participante | Sistema |
