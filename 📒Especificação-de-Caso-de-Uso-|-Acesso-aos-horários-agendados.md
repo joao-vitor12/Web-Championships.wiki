@@ -14,6 +14,6 @@
 | 5 - O usuário pode editar a data caso queira.  | 6 - O sistema disponibiliza as informações para os clientes que queiram alugar a quadra. |
 
 ## Fluxo Alternativo
-| Locatário | Sistema |
+| Cliente | Sistema |
 | ------------- | ------------- |
-| 1 - A quadra já pode estar ocupada.  | 2 - A data a hora pode não entrar nos dias uteis do negócio, o sistema pede para editar a data ou a hora. |
+| 1 - A quadra já pode estar ocupada.  | 2 - O sistema pode oferecer outros horários, ou outros locais para alugar. |
