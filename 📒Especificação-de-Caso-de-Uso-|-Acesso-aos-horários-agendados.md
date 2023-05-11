@@ -16,4 +16,4 @@
 ## Fluxo Alternativo
 | Cliente | Sistema |
 | ------------- | ------------- |
-| 1 - A quadra já pode estar ocupada.  | 2 - O sistema pode oferecer outros horários, ou outros locais para alugar. |
+| 1 - A quadra já pode estar ocupada naquele horário.  | 2 - O sistema pode oferecer outros horários, ou outros locais para alugar. |
