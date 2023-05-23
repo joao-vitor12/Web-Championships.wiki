@@ -1,5 +1,5 @@
 ###  Classe Participante)
-A classe Participante é responsável por algumas informações pessoais do participante.
+A classe Participante é responsável por guardar algumas informações pessoais do participante.
 |  Atributos | Decrição |
 | ------------- | ------------- |
 | Nome:  |  Armazena o nome do participante  |
