@@ -22,3 +22,47 @@ A classe Time é responsável por armazenar informações de um time que irá pa
 | ------------- | ------------- |
 | Nome do time:  |  Armazena o nome de uma equipe  |
 | Nome dos participantes:  | Armazena o nome dos jogadores que formam uma equipe |
+###  Classe Campeonato)
+A classe Campeonato é responsável por armazenar a data e hora ,numero de times dos campeonatos
+|  Atributos | Decrição |
+| ------------- | ------------- |
+| Data:  |  Armazena a data que ira acontecer o cempeonato  |
+| Hora:  | Armazena o horaio que ira acontecer o cempeonato |
+| Numero de times: |Armazena o numero de time registrados no campeonato |
+| Nome campeonato: | Armazena o nome de um certo campeonato |
+###  Classe Agendamento)
+A classe Agendamento é responsável por armazenar a data e hora agendadas relacionadas com uma certa quadra.
+|  Atributos | Decrição |
+| ------------- | ------------- |
+| Data:  |  Armazena a data agendada|
+| Hora:  | Armazena a hora agendada |
+
+###  Classe Oranizador)
+A classe Agendamento é responsável por armazenar o nome e telefone dos organizadores.
+|  Atributos | Decrição |
+| ------------- | ------------- |
+| Nome:  |  Armazena o nome do organizador|
+| Numero:  | Armazena o telefone do organizador |
+
+
+###  Classe Quadra)
+A classe Quadra é responsável por armazenar o endereço e a  capacidade das quadras
+|  Atributos | Decrição |
+| ------------- | ------------- |
+| Endereço:  |  Armazena o endereço da quadra|
+| Capacida:  | Armazena a capacidade da quadra |
+
+###  Classe Pagamento)
+A classe Pagameento é responsável por armazenar o valor e data de vencimento dos pagamentos.
+|  Atributos | Decrição |
+| ------------- | ------------- |
+| Valor:  |  Armazena o valor do pagamento|
+| Data de Vencimento:  | Armazena a data de vencimento do pagamento |
+
+###  Classe Locatario)
+A classe Locatario é responsável por armazenar o nome e telefone dos locatarios.
+|  Atributos | Decrição |
+| ------------- | ------------- |
+| Nome:  |  Armazena o nome do locatario|
+| Telefone:  | Armazena o telefone do locatario |
+
