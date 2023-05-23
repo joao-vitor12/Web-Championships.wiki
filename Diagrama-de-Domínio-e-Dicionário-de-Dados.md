@@ -38,7 +38,7 @@ A classe Agendamento é responsável por armazenar a data e hora agendadas relac
 | Hora:  | Armazena a hora agendada |
 
 ###  Classe Oranizador)
-A classe Agendamento é responsável por armazenar o nome e telefone dos organizadores.
+A classe Organizador é responsável por armazenar o nome e telefone dos organizadores.
 |  Atributos | Decrição |
 | ------------- | ------------- |
 | Nome:  |  Armazena o nome do organizador|
