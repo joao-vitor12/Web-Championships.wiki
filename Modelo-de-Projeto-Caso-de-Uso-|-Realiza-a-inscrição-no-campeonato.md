@@ -1,69 +1,45 @@
 # Ator: Participante
 ## Passo 1
 
- 1- O organizador requisita organizar um campeonato.  
+1 - O participante requisita participar em um campeonato.
 
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/afce66e4-cfbf-45d7-93de-7c9d45cfbfce)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/b3428bf6-b8b0-49a1-ba2f-08922144374e)
 
-### Classes Relacionadas:
- 
-Organizador
-
-Campeonato
 
 ## Passo 2
-2-O sistema requeri o formato do campeonato e a região de preferencia do cliente .
 
+2 - O sistema requeri dados do campeonato quanto ao desejo do usuário.
+3 - O participante preenche as informações de endereço e modalidade desejada para o campeonato.
+4 - O sistema analisa os dados e mostra campeonatos disponíveis.
 
-3- O organizador informa a região de preferencia para seu campeonato e diz como será o formato dele.   
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/d5d23aad-d438-4e8a-bb1e-d6486e7c699e)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/05e281ac-94a1-411b-81a1-21f7c30a31ff)
 
-###  Classes Relacionadas: 
-
-Organizador  
-
-Campeonato
 
 ## Passo 3
-4-O sistema mostra as quadras disponíveis.
 
-5- O organizador seleciona uma quadra .
+5 - O participante seleciona um campeonato.
+6 - O sistema solicita o preenchimento de dados da equipe.
+7 - O participante realiza o preenchimento.
 
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/b32f417d-d636-4b4f-9fa5-da6c15c04efd)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/35bd283c-3751-44f3-8ef3-cf038667d146)
   
 ###  Classes Relacionadas:
-Quadra 
+* Participante
+* Time
+* Inscrição
+* Campeonato
 
-Organizador
 
 ## Passo 4
-6-O sistema mostra os horários disponíveis .
+8 - O sistema solicita o pagamento da taxa de inscrição do campeonato.
+9 - O participante seleciona o modo de pagamento.
+10 - O sistema realiza o pagamento e conclui a inscrição do cliente no campeonato.
 
-7- O organizador seleciona o horário desejado. 
-
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/14835e59-d3c6-44ce-b59f-5c49532eda37)
-
-###  Classes Relacionadas: 
-Quadra
- 
-Campeonato
- 
-Agendamento
-
-## Passo 5
-
-8-O sistema requisita o pagamento do cliente e da a opção de pagamento.
-
-9- O organizador seleciona a forma de pagamento.
-
-10-O sistema  realiza o pagamento e registra o campeonato do cliente.
-
-
-
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/4ca9c009-f461-4f05-8f83-80afa44a2505)
-
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/0763278b-7e02-402b-80e0-165ccd152c28)
 
 ###  Classes Relacionadas:
-Agendamento
-
-Pagamento
+* Pagamento
+* Participante
+* Time
+* Inscrição
+* Campeonato
