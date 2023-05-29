@@ -7,10 +7,9 @@
 ### Organizar - Campeonato
 Feito por Alessandro
 
-![image](https://user-images.githubusercontent.com/126192314/228930754-1ddc4a60-ee0b-40fc-83a9-608871465b3d.png)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/54c84776-a83e-491a-95b4-c43fe79d1183)
 
-![image](https://user-images.githubusercontent.com/126192314/228930992-f0ecd337-f161-4755-9354-eb362c17bb51.png)
-
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/beb82dd6-6a10-4dd0-9bbc-e8e3ac5befc5)
 ***
 ### Participar - Campeonato
 Feito por João Vitor
