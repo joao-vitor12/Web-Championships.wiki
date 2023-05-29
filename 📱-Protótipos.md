@@ -17,7 +17,7 @@ Feito por João Vitor
 
 ![image](https://user-images.githubusercontent.com/126192314/228931262-198bd4f3-8fc1-4f50-a727-73909b1ef8d5.png)
 
-![image](https://user-images.githubusercontent.com/126192314/228931414-766065f5-e9b7-4c6c-adba-3aabccf2a92b.png)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/270ab005-03da-4cf4-924f-785b18b33b8b)
 
 ![image](https://user-images.githubusercontent.com/126192314/228933293-b0df7ece-0eb6-4103-bffe-8372543f85f9.png)
 
