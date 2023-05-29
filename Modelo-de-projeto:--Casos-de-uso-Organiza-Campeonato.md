@@ -1,37 +1,56 @@
 # Ator: Organizador
-
+## Passo 1
 
  1- O organizador requisita organizar um campeonato.  
 
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/afce66e4-cfbf-45d7-93de-7c9d45cfbfce)
 
-### Entidades envolvidas: Organizador e Campeonato
+### Classes Relacionadas:
+ 
+Organizador
 
+Campeonato
+
+## Passo 2
 2-O sistema requeri o formato do campeonato e a região de preferencia do cliente .
 
 
 3- O organizador informa a região de preferencia para seu campeonato e diz como será o formato dele.   
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/d5d23aad-d438-4e8a-bb1e-d6486e7c699e)
 
-###  Entidades envolvidas: Organizador e Campeonato
+###  Classes Relacionadas: 
 
+Organizador  
 
+Campeonato
+
+## Passo 3
 4-O sistema mostra as quadras disponíveis.
 
 5- O organizador seleciona uma quadra .
 
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/b32f417d-d636-4b4f-9fa5-da6c15c04efd)
   
-###  Entidades envolvidas: Quadra e Organizador.
+###  Classes Relacionadas:
+Quadra 
 
+Organizador
+
+## Passo 4
 6-O sistema mostra os horários disponíveis .
 
 7- O organizador seleciona o horário desejado. 
 
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/14835e59-d3c6-44ce-b59f-5c49532eda37)
 
-###  Entidades envolvidas: Quadra , Campeonato e Agendamento.
+###  Classes Relacionadas: 
+Quadra
+ 
+Campeonato
+ 
+Agendamento
 
+## Passo 5
 
 8-O sistema requisita o pagamento do cliente e da a opção de pagamento.
 
@@ -44,4 +63,7 @@
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/4ca9c009-f461-4f05-8f83-80afa44a2505)
 
 
-###  Entidades envolvidas: Agendamento e Pagamento.
+###  Classes Relacionadas:
+Agendamento
+
+Pagamento
