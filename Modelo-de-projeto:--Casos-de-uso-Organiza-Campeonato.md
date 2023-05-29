@@ -22,7 +22,7 @@
 
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/b32f417d-d636-4b4f-9fa5-da6c15c04efd)
   
-###  Entidades envolvidas: Quadra e Campeonato.
+###  Entidades envolvidas: Quadra e Organizador.
 
 6-O sistema mostra os horários disponíveis .
 
