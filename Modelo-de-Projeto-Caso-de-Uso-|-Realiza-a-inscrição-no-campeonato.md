@@ -5,6 +5,9 @@
 
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/b3428bf6-b8b0-49a1-ba2f-08922144374e)
 
+###  Classes Relacionadas:
+Não ocorre relação entre classes.
+
 
 ## Passo 2
 
@@ -15,6 +18,9 @@
 4 - O sistema analisa os dados e mostra campeonatos disponíveis.
 
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/05e281ac-94a1-411b-81a1-21f7c30a31ff)
+
+###  Classes Relacionadas:
+Não ocorre relação entre classes.
 
 
 ## Passo 3
