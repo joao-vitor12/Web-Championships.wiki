@@ -1,4 +1,4 @@
-# Ator: Organizador
+# Ator: Participante
 ## Passo 1
 
  1- O organizador requisita organizar um campeonato.  
