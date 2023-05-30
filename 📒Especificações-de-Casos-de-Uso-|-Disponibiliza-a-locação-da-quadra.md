@@ -14,6 +14,6 @@
 | 5 - Envia os dados.  | 6 - O sistema realiza o faz anúncio da quadra. |
 
 ## Fluxo Alternativo
-| Cliente | Sistema |
+| Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - Pode acontecer que aquele local já esteja alugado.  | 2 - O sistema oferece outros locais próximos que estejam disponíveis. |
+| 1 - Anuncia a quadra.  | 2 - A quadra é anunciada e alugada, desse jeito ela já está ocupada, então o sistema marca como ocupada, mas ele também mostra quadras próximas daquela que já está ocupada. |
