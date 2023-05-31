@@ -20,7 +20,8 @@ Não ocorre relação entre classes.
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/05e281ac-94a1-411b-81a1-21f7c30a31ff)
 
 ###  Classes Relacionadas:
-Não ocorre relação entre classes.
+* Participante
+* Campeonato
 
 
 ## Passo 3
@@ -36,7 +37,6 @@ Não ocorre relação entre classes.
 ###  Classes Relacionadas:
 * Participante
 * Time
-* Inscrição
 * Campeonato
 
 
@@ -51,7 +51,4 @@ Não ocorre relação entre classes.
 
 ###  Classes Relacionadas:
 * Pagamento
-* Participante
-* Time
 * Inscrição
-* Campeonato
