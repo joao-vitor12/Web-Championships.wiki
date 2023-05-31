@@ -50,5 +50,6 @@ Não ocorre relação entre classes.
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/0763278b-7e02-402b-80e0-165ccd152c28)
 
 ###  Classes Relacionadas:
+* Participante
 * Pagamento
 * Inscrição
