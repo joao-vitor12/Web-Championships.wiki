@@ -5,7 +5,9 @@
 
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/afce66e4-cfbf-45d7-93de-7c9d45cfbfce)
 
+###  Classes Relacionadas: 
 
+Não ocorre relação entre classes
 
 ## Passo 2
 2-O sistema requeri o formato do campeonato e a região de preferencia do cliente .
