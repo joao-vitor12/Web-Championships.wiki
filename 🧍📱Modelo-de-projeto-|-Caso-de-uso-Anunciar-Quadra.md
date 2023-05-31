@@ -20,7 +20,7 @@ Não ocorre relação entre classes.
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/86078001/37203a1c-3a65-4ed5-9812-c561316e43a3)
 
 ###  Classes Relacionadas:
-* Região
+* Endereço 
 
 ## Passo 3
 
@@ -33,7 +33,7 @@ Não ocorre relação entre classes.
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/86078001/94a9b04a-ffb1-429a-8209-9e9484c86556)
 
 ###  Classes Relacionadas:
-* Dia
+* Data
 
 ## Passo 4
 
@@ -46,5 +46,5 @@ Não ocorre relação entre classes.
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/86078001/89dd0fa4-9b1f-41b9-88ac-0d5a3d9f6d91)
 
 ###  Classes Relacionadas:
-* Dia
-* Região
+* Data
+* Endereço 
