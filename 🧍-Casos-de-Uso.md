@@ -1,5 +1,5 @@
 ## Diagrama de Casos de Uso:
-![image](https://user-images.githubusercontent.com/126192314/234956751-b819052f-eeda-43ac-86ba-db70695ff1af.png)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126102239/6078d576-7d87-4cdf-90fb-757d45e7e6a1)
 
 ##  Dicionário de Dados:
 
