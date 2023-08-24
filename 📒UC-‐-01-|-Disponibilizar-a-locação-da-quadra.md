@@ -1,7 +1,7 @@
 |   | Anúncio de Quadra |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
-| Caso de Uso:  | Locação da quadra |
+| Caso de Uso:  | Disponibilizar a locação da quadra |
 | Descrição: | O usuário realiza o registro da quadra. |
 | Pré-Condições: | O usuário no menu já pode visualizar outros locais que já foram cadastrados, dessa maneira o usuário pode ver exemplos para fazer seu anúncio. |
 | Pós-Condições: | O negócio recebi as informações, e depois envia para o sistema. | 
