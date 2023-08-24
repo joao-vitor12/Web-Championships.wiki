@@ -1,7 +1,7 @@
 |   | Realiza a Inscrição no Campeonato |
 | ------------- | ------------- |
 | Ator:  | Participante  |
-| Caso de Uso:  | Realiza a inscrição no campeonato |
+| Caso de Uso:  | Realizar a inscrição no campeonato |
 | Descrição:  | O participante realiza a inscrição no campeonato que deseja participar. |
 | Pré-Condições: | Deve possuir ao menos um campeonato disponível no sistema para inscrição.  |
 | Pós-Condições: | O usuário obtém inscrição concluída para o campeonato.  |
