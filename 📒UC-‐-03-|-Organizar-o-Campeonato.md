@@ -1,7 +1,7 @@
 |   | Processo 3 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
-| Caso de Uso:  | Organiza o campeonato |
+| Caso de Uso:  | Organizar o campeonato |
 | Descrição: | O organizador registra o formato do campeonato desejado e aluga o local desejado. |
 | Pré-Condições: |O sistema deve possuir uma ou mais quadras registradas. |
 | Pós-Condições: |   O usuário terá seu campeonato registrado. |
