@@ -1,4 +1,4 @@
-|   | Processo 3 |
+|   | UC - 03 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
 | Caso de Uso:  | Organizar o campeonato |
