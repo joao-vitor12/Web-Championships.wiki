@@ -1,4 +1,4 @@
-|   | UC - 01 |
+|   | UC - 02 |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
 | Caso de Uso:  | Acessar os horários agendados |
