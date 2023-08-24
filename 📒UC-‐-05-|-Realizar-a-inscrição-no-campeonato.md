@@ -1,4 +1,4 @@
-|   | Realiza a Inscrição no Campeonato |
+|   | UC - 05 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
 | Caso de Uso:  | Realizar a inscrição no campeonato |
