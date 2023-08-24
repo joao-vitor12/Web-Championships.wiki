@@ -1,4 +1,4 @@
-|   | Registro de horários |
+|   | UC - 01 |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
 | Caso de Uso:  | Acessar os horários agendados |
