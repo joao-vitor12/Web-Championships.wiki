@@ -9,38 +9,38 @@
 | 2. Organizador: Usuários que criam e organizam campeonato(s)  |
 | 3. Participante: Usuário que usará o sistema para participar de campeonato(s)  |
 
-|   | Processo 1 |
+|   | UC - 01 |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
-| Caso de Uso:  | Locação da quadra |
-| Descrição: | O usuário realiza o registro da quadra em relação a disponibilidade de horários. |
+| Caso de Uso:  | Disponibilizar a locação da quadra |
+| Descrição: | O locatário realiza o registro da quadra em relação a disponibilidade de horários. |
 
-|   | Processo 2 |
+|   | UC - 02 |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
-| Caso de Uso:  | Acesso aos horários agendados |
-| Descrição: | O usuário é capaz de acessar os horários que houve agendamento em sua quadra. |
+| Caso de Uso:  | Acessar os horários agendados |
+| Descrição: | O locatário é capaz de acessar os horários que houve agendamento em sua quadra. |
 
-|   | Processo 3 |
+|   | UC - 03 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
-| Caso de Uso:  | Organiza o campeonato |
+| Caso de Uso:  | Organizar o campeonato |
 | Descrição: | O organizador registra o formato do campeonato desejado e aluga o local desejado. |
 
-|   | Processo 4 |
+|   | UC - 04 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
-| Caso de Uso:  | Histórico de organização |
+| Caso de Uso:  | Acessar os campeonatos organizados |
 | Descrição: | O organizador possuí acesso ao histórico de campeonatos criados. |
 
-|   | Processo 5 |
+|   | UC - 05 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
-| Caso de Uso:  | Realiza a inscrição no campeonato |
+| Caso de Uso:  | Realizar a inscrição no campeonato |
 | Descrição: | O participante realiza a inscrição no campeonato que deseja participar. |
 
-|   | Processo 6 |
+|   | UC - 06 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
-| Caso de Uso:  | Histórico de campeonatos participados |
+| Caso de Uso:  | Acessar os campeonatos participados |
 | Descrição: | O participante possuí um histórico, contendo informações de campeonatos participados. |
