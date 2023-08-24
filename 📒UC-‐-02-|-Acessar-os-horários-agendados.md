@@ -1,7 +1,7 @@
 |   | Registro de horários |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
-| Caso de Uso:  | Agendamento das quadras |
+| Caso de Uso:  | Acessar os horários agendados |
 | Descrição: | O usuário informa a disponibilidade de horários da quadra. |
 | Pré-Condições: | O usuário vai ter sugestões de dias e horários para registrar no sistema. |
 | Pós-Condições: | O usuário envia para o negócio, e depois envia para o sistema. |
