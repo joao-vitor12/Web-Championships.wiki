@@ -1,4 +1,4 @@
-|   | Processo 4 |
+|   | UC - 04 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
 | Caso de Uso:  | Acessar os campeonatos organizados |
