@@ -1,4 +1,4 @@
-|   | Histórico Campeonatos Participados |
+|   | UC - 06 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
 | Caso de Uso:  | Acessar os campeonatos participados |
