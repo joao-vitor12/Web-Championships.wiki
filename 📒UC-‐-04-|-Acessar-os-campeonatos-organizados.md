@@ -1,7 +1,7 @@
 |   | Processo 4 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
-| Caso de Uso:  | Organiza o campeonato |
+| Caso de Uso:  | Acessar os campeonatos organizados |
 | Descrição: | O organizador registra o formato do campeonato desejado e aluga o local desejado. |
 | Pré-Condições: |O usuário ter um ou mais campeonatos registrados. |
 | Pós-Condições: | O usuário terá acesso ao seu histórico de campeonatos organizados. |
