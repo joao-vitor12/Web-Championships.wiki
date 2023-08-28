@@ -13,5 +13,3 @@
 | ------------- | ------------- |
 | 1- O organizador requisita o seu histórico de campeonatos | 2-O sistema mostra a relação de todos os campeonatos já organizados pelo cliente |
 | 3- O organizador seleciona o campeonato que deseja ver mais informações | 4-O sistema mostra as informações do campeonato |
-
-made by Alessandro Simões Medrano
