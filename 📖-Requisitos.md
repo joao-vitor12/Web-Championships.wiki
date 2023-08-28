@@ -1,9 +1,14 @@
 ### Requisitos Funcionais
- - RF01 – O sistema deve permitir que o locatário faça o registro de quadras.
- - RF02 – O sistema deve permitir que o locatário visualize os horários que houve agendamento em sua quadra.
- - RF03 – O sistema deve permitir que um organizador registre um campeonato.
- - RF04 – O sistema deve exibir para o organizador o histórico de seus campeonatos organizados.
- - RF05 – O sistema deve permitir que o participante realiza a inscrição no campeonato.
+ - RF01 – O sistema deve permitir que o locatário faça o registro de quadras;
+
+ - RF02 – O sistema deve permitir que o locatário visualize os horários que houve agendamento em sua quadra;
+
+ - RF03 – O sistema deve permitir que um organizador registre um campeonato;
+
+ - RF04 – O sistema deve exibir para o organizador o histórico de seus campeonatos organizados;
+
+ - RF05 – O sistema deve permitir que o participante realiza a inscrição no campeonato;
+
  - RF06 – O sistema deve exibir para o participante o histórico de seus campeonatos participados.
 ***
 ### Requisitos Não-Funcionais
