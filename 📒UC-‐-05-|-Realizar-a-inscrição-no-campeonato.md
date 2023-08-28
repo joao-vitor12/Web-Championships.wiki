@@ -26,5 +26,3 @@
 | ------------- | ------------- |
 |     | 10 - O sistema informa que não ocorreu o pagamento e não conclui a inscrição do usuário. |
 | 11 - O participante retorna para a etapa 9.  |      |
-
-Feito por João Vitor Simões Mendes
