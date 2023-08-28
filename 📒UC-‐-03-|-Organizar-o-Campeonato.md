@@ -33,6 +33,5 @@
 
 
 
-made by Alessandro Simões Medrano
 
 
