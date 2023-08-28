@@ -11,5 +11,3 @@
 | ------------- | ------------- |
 | 1 - O participante requisita ver o histórico de campeonatos participados.  | 2 - O sistema mostra os campeonatos participados. |
 | 3 - O participante seleciona um campeonato que deseja ver mais informações.  | 4 - O sistema mostra as informações do campeonato. |
-
-Feito por João Vitor Simões Mendes
