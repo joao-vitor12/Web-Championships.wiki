@@ -2,18 +2,12 @@
 | ------------- | ------------- |
 | Ator:  | Locatário  |
 | Caso de Uso:  | Acessar os horários agendados |
-| Descrição: | O usuário informa a disponibilidade de horários da quadra. |
-| Pré-Condições: | O usuário vai ter sugestões de dias e horários para registrar no sistema. |
-| Pós-Condições: | O usuário envia para o negócio, e depois envia para o sistema. |
+| Descrição: | O locatário é capaz de acessar os horários que houve agendamento em sua quadra. |
+| Pré-Condições: | O locatário deve possuir uma quadra registrada no sistema. |
+| Pós-Condições: | O locatário tem acesso aos horários agendados em sua quadra. |
 
 ## Fluxo Principal
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - Informa o o dia e a hora.  | 2 - Faz a verificação das informações. |
-| 3 - Recebi o retorno do sistema.  | 4 - O sistema pega as informações e sincroniza com anúncio da quadra. |
-| 5 - O usuário pode editar a data caso queira.  | 6 - O sistema disponibiliza as informações para os clientes que queiram alugar a quadra. |
+| 1 - O locatário requisita visualizar os horários agendados em sua quadra.  | 2 - O sistema mostra uma agenda, contendo os horários alugados e disponíveis. |
 
-## Fluxo Alternativo
-| Cliente | Sistema |
-| ------------- | ------------- |
-| 1 - A quadra já pode estar ocupada naquele horário.  | 2 - O sistema pode oferecer outros horários, ou outros locais para alugar. |
