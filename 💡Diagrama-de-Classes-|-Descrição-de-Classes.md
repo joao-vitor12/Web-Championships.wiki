@@ -42,13 +42,6 @@
 | **Métodos**  | mostraDescri(): mostra uma descrição do campeonato, contendo informações sobre o nome, modalidade e número de inscritos máximo e no momento; verificaCap(): compara o número de inscritos com o limite de inscritos para liberar ou bloquear a inscrição em um campeonato.  |
 | **Associação**  |  |
 ***
-|  Nome Classe | Historico |
-| ------------- | ------------- |
-| **Descrição**  |  Esta classe armazena informações sobre o histórico de campeonatos do participante/organizador  |
-| **Atributos**  | Seus atributos são:  **tipo_hist** do tipo int; **modalidade** do tipo string; **num_ins** do tipo int; **num_max** do tipo int |
-| **Métodos**  | mostraDescri(): mostra uma descrição do campeonato, contendo informações sobre o nome, modalidade e número de inscritos máximo e no momento; verificaCap(): compara o número de inscritos com o limite de inscritos para liberar ou bloquear a inscrição em um campeonato.  |
-| **Associação**  |  |
-***
 |  Nome Classe | Quadra |
 | ------------- | ------------- |
 | Descrição  |  Esta classe armazena informações sobre a quadra dos locatários  |
