@@ -4,21 +4,21 @@
 | ------------- | ------------- |
 | **Descrição**  |  Esta classe armazena informações sobre o locatário  |
 | **Atributos**  | Seus atributos são:  **nome_loc** do tipo string; **tel_loc** do tipo string |
-| **Métodos**  | getContLoc(): reponsável por retornar o contato do locatário |
+| **Métodos**  | getContLoc(): responsável por retornar o contato do locatário |
 | **Associação**  |  |
 ***
 |  Nome Classe | Organizador |
 | ------------- | ------------- |
 | **Descrição**  |  Esta classe armazena informações sobre o organizador  |
 | **Atributos**  | Seus atributos são:  **nome_org** do tipo string; **tel_org** do tipo string |
-| **Métodos**  | getContOrg(): reponsável por retornar o contato do organizador |
+| **Métodos**  | getContOrg(): responsável por retornar o contato do organizador |
 | **Associação**  |  |
 ***
 |  Nome Classe | Participante |
 | ------------- | ------------- |
 | **Descrição**  |  Esta classe armazena informações sobre o participante  |
 | **Atributos**  | Seus atributos são:  **nome_part** do tipo string; **tel_part** do tipo string |
-| **Métodos**  | getContPart(): reponsável por retornar o contato do participante |
+| **Métodos**  | getContPart(): responsável por retornar o contato do participante |
 | **Associação**  |  |
 ***
 |  Nome Classe | Inscricao |
@@ -45,27 +45,27 @@
 |  Nome Classe | Quadra |
 | ------------- | ------------- |
 | **Descrição**  |  Esta classe armazena informações sobre a quadra dos locatários  |
-| **Atributos**  | Seus atributos são:  endeco do tipo string; capacidade do tipo int |
-| **Métodos**  | getEndereco() reponsável por retornar o endereço da quadra e getCapacidade() reponsável por retornar a capacidade da quadra |
+| **Atributos**  | Seus atributos são:  **endereco** do tipo string; **capacidade** do tipo int |
+| **Métodos**  | getEndereco() responsável por retornar o endereço da quadra e getCapacidade() responsável por retornar a capacidade da quadra |
 | **Associação** |  |
 ***
 |  Nome Classe | Agendamento |
 | ------------- | ------------- |
 | **Descrição**  |  Esta classe armazena informações sobre o agendamento de uma quadra |
-| **Atributos**  | Seus atributos são:  data do tipo Date ; horario do tipo String |
-| **Métodos**  | verificarHor() reponsável por verificar se existe um certo horario disponivel ; gerarAgen() reponsável por agendar um horario da quadra ; cancelarAgen() responsavel por cancelar o agendademento |
+| **Atributos**  | Seus atributos são:  **data** do tipo Date ; **horario** do tipo String |
+| **Métodos**  | verificarHor() responsável por verificar se existe um certo horário disponível ; gerarAgen() responsável por agendar um horário da quadra ; cancelarAgen() responsável por cancelar o agendamento |
 | **Associação** |  |
 ***
 |  Nome Classe | Pagamento |
 | ------------- | ------------- |
 | **Descrição**  |  Esta classe armazena informações sobre o qualquer pagamento |
-| **Atributos**  | Seus atributos são:  valor do tipo int ; data_vencimento do tipo Date ; tipo_pgt do tipo int sendo um atributo para saber se o pagamento é um aluguel ou uma taxa |
-| **Métodos**  | getDesc() reponsável retornar a descrição do pagamento ; verificarPag() reponsável por verificar se o pagamento foi realizado |
+| **Atributos**  | Seus atributos são:  **valor** do tipo int ; **data_vencimento** do tipo Date ; **tipo_pgt** do tipo int sendo um atributo para saber se o pagamento é um aluguel ou uma taxa |
+| **Métodos**  | getDesc() responsável retornar a descrição do pagamento ; verificarPag() responsável por verificar se o pagamento foi realizado |
 | **Associação**  |  |
 ***
 |  Nome Classe | Historico |
 | ------------- | ------------- |
-| **Descrição**  |  Esta classe armazena informações sobre o historico do organizador e do participante |
-| **Atributos**  | Seus atributos são:   tipo_hist do tipo  int  responsavel por saber se o histórico é de um organizador ou de um participante ;|
-| **Métodos**  | verificarHist(int ator) responsavel por retornar em lista todo o histórico do ator |
+| **Descrição**  |  Esta classe armazena informações sobre o histórico do organizador e do participante |
+| **Atributos**  | Seus atributos são:   **tipo_hist** do tipo  int  responsável por saber se o histórico é de um organizador ou de um participante ;|
+| **Métodos**  | verificarHist(int ator) responsável por retornar em lista todo o histórico do ator |
 | **Associação**  |  |
