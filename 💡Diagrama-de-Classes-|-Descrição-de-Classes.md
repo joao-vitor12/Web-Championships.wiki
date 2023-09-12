@@ -44,27 +44,28 @@
 ***
 |  Nome Classe | Quadra |
 | ------------- | ------------- |
-| Descrição  |  Esta classe armazena informações sobre a quadra dos locatários  |
-| Atributos  | Seus atributos são:  endeco do tipo string; capacidade do tipo int |
-| Métodos  | getEndereco() reponsável por retornar o endereço da quadra e getCapacidade() reponsável por retornar a capacidade da quadra |
-| Associação  |  |
+| **Descrição**  |  Esta classe armazena informações sobre a quadra dos locatários  |
+| **Atributos**  | Seus atributos são:  endeco do tipo string; capacidade do tipo int |
+| **Métodos**  | getEndereco() reponsável por retornar o endereço da quadra e getCapacidade() reponsável por retornar a capacidade da quadra |
+| **Associação** |  |
 ***
 |  Nome Classe | Agendamento |
 | ------------- | ------------- |
-| Descrição  |  Esta classe armazena informações sobre o agendamento de uma quadra |
-| Atributos  | Seus atributos são:  data do tipo Date ; horario do tipo String |
-| Métodos  | verificarHor() reponsável por verificar se existe um certo horario disponivel ; gerarAgen() reponsável por agendar um horario da quadra ; cancelarAgen() responsavel por cancelar o agendademento |
+| **Descrição**  |  Esta classe armazena informações sobre o agendamento de uma quadra |
+| **Atributos**  | Seus atributos são:  data do tipo Date ; horario do tipo String |
+| **Métodos**  | verificarHor() reponsável por verificar se existe um certo horario disponivel ; gerarAgen() reponsável por agendar um horario da quadra ; cancelarAgen() responsavel por cancelar o agendademento |
+| **Associação** |  |
 ***
 |  Nome Classe | Pagamento |
 | ------------- | ------------- |
-| Descrição  |  Esta classe armazena informações sobre o qualquer pagamento |
-| Atributos  | Seus atributos são:  valor do tipo int ; data_vencimento do tipo Date ; tipo_pgt do tipo int sendo um atributo para saber se o pagamento é um aluguel ou uma taxa |
-| Métodos  | getDesc() reponsável retornar a descrição do pagamento ; verificarPag() reponsável por verificar se o pagamento foi realizado |
-| Associação  |  |
+| **Descrição**  |  Esta classe armazena informações sobre o qualquer pagamento |
+| **Atributos**  | Seus atributos são:  valor do tipo int ; data_vencimento do tipo Date ; tipo_pgt do tipo int sendo um atributo para saber se o pagamento é um aluguel ou uma taxa |
+| **Métodos**  | getDesc() reponsável retornar a descrição do pagamento ; verificarPag() reponsável por verificar se o pagamento foi realizado |
+| **Associação**  |  |
 ***
 |  Nome Classe | Historico |
 | ------------- | ------------- |
-| Descrição  |  Esta classe armazena informações sobre o historico do organizador e do participante |
-| Atributos  | Seus atributos são:   tipo_hist do tipo  int  responsavel por saber se o histórico é de um organizador ou de um participante ;|
-| Métodos  | verificarHist(int ator) responsavel por retornar em lista todo o histórico do ator |
-| Associação  |  |
+| **Descrição**  |  Esta classe armazena informações sobre o historico do organizador e do participante |
+| **Atributos**  | Seus atributos são:   tipo_hist do tipo  int  responsavel por saber se o histórico é de um organizador ou de um participante ;|
+| **Métodos**  | verificarHist(int ator) responsavel por retornar em lista todo o histórico do ator |
+| **Associação**  |  |
