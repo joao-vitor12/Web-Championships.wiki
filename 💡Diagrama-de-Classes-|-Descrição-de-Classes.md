@@ -1,4 +1,4 @@
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/7300b4ee-2936-42e0-a6db-2a6e44e1f363)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/054b402d-6e1e-4b85-9f29-729005ce7518)
 
 |  Nome Classe | Locatario |
 | ------------- | ------------- |
