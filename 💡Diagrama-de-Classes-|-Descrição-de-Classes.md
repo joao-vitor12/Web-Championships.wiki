@@ -1,5 +1,7 @@
+## Diagrama de Classes
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/054b402d-6e1e-4b85-9f29-729005ce7518)
-
+***
+## Descrição de Classes
 |  Nome Classe | Locatario |
 | ------------- | ------------- |
 | **Descrição**  |  Esta classe armazena informações sobre o locatário  |
