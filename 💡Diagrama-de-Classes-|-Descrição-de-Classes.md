@@ -73,4 +73,5 @@
 | **Associação**  | **Associação binária entre as classes Organizador e Historico**; um organizador pode visualizar um único histórico, assim como, um histórico pode ser visualizado por somente um organizador. **Associação binária entre as classes Participante e Historico**; um participante pode visualizar um único histórico, assim como, um histórico pode ser visualizado por somente um participante. |
 ***
 ## Diagrama de Objetos
+Fiagrama de Objeto para representar o registro e a locaçao de uma quadra.
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/d048e869-919a-4f5d-a205-449cedf159c6)
