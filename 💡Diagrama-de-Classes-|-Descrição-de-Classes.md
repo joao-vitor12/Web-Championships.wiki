@@ -71,3 +71,5 @@
 | **Atributos**  | Seus atributos são:   **tipo_hist** do tipo  int  responsável por saber se o histórico é de um organizador ou de um participante ;|
 | **Métodos**  | verificarHist(int ator) responsável por retornar em lista todo o histórico do ator |
 | **Associação**  | **Associação binária entre as classes Organizador e Historico**; um organizador pode visualizar um único histórico, assim como, um histórico pode ser visualizado por somente um organizador. **Associação binária entre as classes Participante e Historico**; um participante pode visualizar um único histórico, assim como, um histórico pode ser visualizado por somente um participante. |
+***
+## Diagrama de Objetos
