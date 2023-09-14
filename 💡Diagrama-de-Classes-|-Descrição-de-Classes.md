@@ -1,5 +1,5 @@
 ## Diagrama de Classes
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/054b402d-6e1e-4b85-9f29-729005ce7518)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/82a37274-747e-4ba3-8a08-0d53bfe564fe)
 ***
 ## Descrição de Classes
 |  Nome Classe | Locatario |
@@ -73,3 +73,4 @@
 | **Associação**  | **Associação binária entre as classes Organizador e Historico**; um organizador pode visualizar um único histórico, assim como, um histórico pode ser visualizado por somente um organizador. **Associação binária entre as classes Participante e Historico**; um participante pode visualizar um único histórico, assim como, um histórico pode ser visualizado por somente um participante. |
 ***
 ## Diagrama de Objetos
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/d048e869-919a-4f5d-a205-449cedf159c6)
