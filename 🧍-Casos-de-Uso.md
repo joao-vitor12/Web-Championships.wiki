@@ -18,8 +18,8 @@
 |   | UC - 02 |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
-| Caso de Uso:  | Acessar os horários agendados |
-| Descrição: | O locatário é capaz de acessar os horários que houve agendamento em sua quadra. |
+| Caso de Uso:  | Visualizar os horários agendados |
+| Descrição: | O locatário é capaz de visualizar os horários que houve agendamento em sua quadra. |
 
 |   | UC - 03 |
 | ------------- | ------------- |
@@ -30,7 +30,7 @@
 |   | UC - 04 |
 | ------------- | ------------- |
 | Ator:  | Organizador  |
-| Caso de Uso:  | Acessar os campeonatos organizados |
+| Caso de Uso:  | Visualizar os campeonatos organizados |
 | Descrição: | O organizador possuí acesso ao histórico de campeonatos criados. |
 
 |   | UC - 05 |
@@ -42,5 +42,5 @@
 |   | UC - 06 |
 | ------------- | ------------- |
 | Ator:  | Participante  |
-| Caso de Uso:  | Acessar os campeonatos participados |
-| Descrição: | O participante possuí um histórico, contendo informações de campeonatos participados. |
+| Caso de Uso:  | Visualizar os campeonatos participados |
+| Descrição: | O participante pode visualizar um histórico, contendo informações de campeonatos participados. |
