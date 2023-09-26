@@ -1,7 +1,7 @@
 |   | UC - 02 |
 | ------------- | ------------- |
 | Ator:  | Locatário  |
-| Caso de Uso:  | Acessar os horários agendados |
+| Caso de Uso:  | Visualizar os horários agendados |
 | Descrição: | O locatário é capaz de acessar os horários que houve agendamento em sua quadra. |
 | Pré-Condições: | O locatário deve possuir uma quadra registrada no sistema. |
 | Pós-Condições: | O locatário tem acesso aos horários agendados em sua quadra. |
