@@ -1,1 +1,1 @@
-![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/1af2ff83-b203-4288-9ab0-1774d8f583e6)
+![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/a468baba-b325-40bb-bd31-05e9d5c9e44d)
