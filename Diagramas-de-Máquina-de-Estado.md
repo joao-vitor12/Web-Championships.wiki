@@ -1,6 +1,11 @@
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/38b2d4b4-8cf9-4499-b9f5-070b4761c0d6)
+***
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/cac2c8aa-0868-4e93-99ad-68cb8673919c)
+***
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/1f133a0a-c321-443e-b753-9a5a6a596672)
+***
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/f29cdc31-d7d1-4c5e-bc82-38797ad4a81c)
+***
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/ae6bb0ce-a5f4-4f49-811b-73783536eab7)
+***
 ![image](https://github.com/joao-vitor12/Web-Championships/assets/126192314/121bdcf4-f960-4778-abf2-cbe975569b60)
