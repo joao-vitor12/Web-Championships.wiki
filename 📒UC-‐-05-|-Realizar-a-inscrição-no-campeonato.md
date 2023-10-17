@@ -13,7 +13,7 @@
 | 3 - O participante preenche as informações de endereço e modalidade desejada para o campeonato.  | 4 - O sistema analisa os dados e mostra campeonatos disponíveis. |
 | 5 - O participante seleciona um campeonato.  | 6 - O sistema solicita o preenchimento de dados da equipe. |
 | 7 - O participante realiza o preenchimento.  | 8 - O sistema solicita o pagamento da taxa de inscrição do campeonato. |
-| 9 - O participante seleciona o modo de pagamento.  | 10 - O sistema realiza o pagamento e conclui a inscrição do cliente no campeonato. |
+| 9 - O participante seleciona o modo e realiza o pagamento.  | 10 - O sistema finaliza a inscrição do cliente no campeonato. |
 ***
 ## Fluxo Alternativo - Localização e/ou Modalidade
 | Participante | Sistema |
