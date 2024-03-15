@@ -9,5 +9,5 @@
 ## Fluxo Principal
 | Locatário | Sistema |
 | ------------- | ------------- |
-| 1 - O time solicita se cadastrar na plataforma.  | 2 - O sistema solicita o nome do time e a liga que o time participa. |
+| 1 - O time solicita se cadastrar na plataforma.  | 2 - O sistema solicita informações do time. |
 | 3 - O time insere as informações.  | 4 - O sistema verifica as informações e realiza o cadastro do time. |
